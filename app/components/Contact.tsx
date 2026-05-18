@@ -2,7 +2,7 @@ import { ArrowUpRight } from "./icons";
 import { Reveal } from "./Reveal";
 
 const BOOKING_URL = "https://cal.com/jamesaldea/ai-automation-discovery-call";
-const EMAIL = "sijeyaldea14@gmail.com";
+const EMAIL = "hello@jamesaldea.com";
 const LINKEDIN_URL =
   "https://www.linkedin.com/in/christian-james-aldea-635a5232a/";
 const GITHUB_URL = "https://github.com/sijeyklm";
@@ -19,7 +19,7 @@ const ENDPOINTS: Endpoint[] = [
     num: "02",
     label: "Email",
     display: EMAIL,
-    href: `mailto:${EMAIL}`,
+    href: `mailto:${hello@jamesaldea.com}`,
   },
   {
     num: "03",
