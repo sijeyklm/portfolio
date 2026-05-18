@@ -39,3 +39,11 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# AI dev tooling (not needed to run the site)
+.claude/
+.agents/
+
+# Dev logs
+dev.log
+*.log
